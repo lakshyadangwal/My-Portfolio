@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAKSHYA DANGWAL — Zine &amp; Engineering Folio</title>
+  <meta
+    name="description"
+    content="One-page zine portfolio of Lakshya Dangwal — BCA (AI & Data Science) student, Frontend & Robotics Intern, Deep Data Science Hackathon 3.0 Winner."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <style>
+    html[data-theme="dark"], html[data-theme="dark"] body {
+      background-color: #141413;
+      color: #efece4;
+    }
+  </style>
+</head>
+<body>
+  <!-- Subtle SVG paper noise filter -->
+  <svg class="paper-noise" aria-hidden="true">
+    <filter id="zine-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#zine-grain)" />
+  </svg>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Compact Folio Bar -->
+  <header class="folio-bar" id="top">
+    <div class="container folio-inner">
+      <div class="folio-left">
+        <span class="folio-tag">VOL. 01 · ISSUE 2026</span>
+        <span class="folio-dot" aria-hidden="true">/</span>
+        <span>NAJAFGARH, NEW DELHI</span>
+      </div>
+
+      <nav class="folio-nav" aria-label="Quick sections">
+        <a href="#dispatches">Experience</a>
+        <a href="#editions">Projects</a>
+        <a href="#lab">Tear-Out Lab</a>
+        <a href="#index">Skills &amp; Edu</a>
+        <a href="#colophon">Contact</a>
+      </nav>
+
+      <div class="folio-controls">
+        <button type="button" class="zine-btn print-btn" id="print-resume-btn">Print</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="zine-sheet">
+    <!-- MASTHEAD + LEAD SPREAD -->
+    <section class="masthead-section">
+      <div class="container">
+        <div class="masthead-banner">
+          <div class="masthead-meta-row">
+            <span>SOFTWARE · AI &amp; DATA SCIENCE · HARDWARE PROTOTYPING</span>
+            <span>GITHUB.COM/LAKSHYADANGWAL</span>
+            <span>LAKSHYA260107@GMAIL.COM</span>
+          </div>
+
+          <h1 class="zine-title" aria-label="Lakshya Dangwal">
+            <span class="title-solid">LAKSHYA</span>
+            <span class="title-outline-wrap">
+              <span class="title-outline">DANGWAL</span>
+              <!-- Hand-drawn marker underline SVG -->
+              <svg class="doodle-underline" viewBox="0 0 420 26" fill="none" aria-hidden="true">
+                <path
+                  d="M4 17C84 6 196 22 288 10C336 4 388 14 416 9"
+                  stroke="currentColor"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M28 22C130 14 250 23 394 16"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+          </h1>
+        </div>
+
+        <!-- 3-Column Newspaper Lead Grid -->
+        <div class="lead-columns">
+          <div class="lead-col lead-col-bio">
+            <div class="col-kicker">00 / PROFILE NOTE</div>
+            <p class="dropcap">
+              Undergraduate studying <strong>BCA (AI &amp; Data Science)</strong> at K.R. Mangalam University
+              (2024–Present), working across frontend web interfaces, offline-first desktop software, and
+              microcontroller IoT prototypes.
+            </p>
+            <p>
+              Built production client websites as a Frontend Developer Intern at <strong>Averix Global Tech</strong>,
+              engineered an IoT livestock monitoring collar during a Robotics Internship at <strong>Rotors</strong>,
+              and won <strong>Deep Data Science Hackathon 3.0</strong> with a 4-member team.
+            </p>
+
+            <div class="inline-doodle-row">
+              <a href="#editions" class="stamp-link">See Selected Projects →</a>
+              <a href="#colophon" class="text-link">Get in touch ↗</a>
+            </div>
+          </div>
+
+          <!-- Halftone Graphic Visual Column -->
+          <div class="lead-col lead-col-halftone">
+            <div class="halftone-frame">
+              <div class="halftone-bg" aria-hidden="true"></div>
+              <div class="halftone-card-inner">
+                <span class="mono-micro">FIELD STAMP // NEW DELHI</span>
+                <div class="halftone-monogram" aria-hidden="true">LD</div>
+                <p class="halftone-caption">
+                  From Rust-powered desktop POS to sensor collars &amp; README linters.
+                </p>
+              </div>
+              <!-- Tilted Marker Stamp -->
+              <div class="rubber-stamp" aria-label="Deep Data Science Hackathon 3.0 Winner">
+                <span>HACKATHON 3.0</span>
+                <strong>WINNER ★</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Facts Newspaper Rail -->
+          <aside class="lead-col lead-col-rail" aria-label="Quick Dossier">
+            <div class="col-kicker">01 / FAST FACTS</div>
+            <dl class="rail-list">
+              <div>
+                <dt>Degree</dt>
+                <dd>BCA (AI &amp; Data Science), 2024–Present</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Najafgarh, New Delhi</dd>
+              </div>
+              <div>
+                <dt>Internships</dt>
+                <dd>Averix Global Tech (Frontend) · Rotors (Robotics)</dd>
+              </div>
+              <div>
+                <dt>Core Stack</dt>
+                <dd>Python, React, TypeScript, FastAPI, SQLite, PostgreSQL</dd>
+              </div>
+              <div>
+                <dt>Links</dt>
+                <dd class="rail-links">
+                  <a href="https://github.com/lakshyadangwal" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <a href="https://www.linkedin.com/in/lakshya-dangwal-42117a30b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPREAD 02: EXPERIENCE & HACKATHON -->
+    <section class="spread double-rule" id="dispatches">
+      <div class="container">
+        <div class="spread-header">
+          <div>
+            <span class="col-kicker">SECTION A · FIELD DISPATCHES</span>
+            <h2 class="spread-heading">Experience &amp; <em>Milestones</em></h2>
+          </div>
+          <p class="spread-deck">
+            Client-facing frontend engineering, microcontroller IoT prototyping, and competitive data science.
+          </p>
+        </div>
+
+        <div class="news-columns-3">
+          <article class="news-col">
+            <div class="news-meta">
+              <span>INTERNSHIP · 2 MONTHS</span>
+              <span>JUN 1 – JUL 30, 2026</span>
+            </div>
+            <h3>Averix Global Tech</h3>
+            <p class="news-role">Frontend Developer Intern</p>
+            <ul class="news-list">
+              <li>Worked with a team to design and build multiple websites for different companies.</li>
+              <li>Developed responsive, user-friendly frontend interfaces for client websites.</li>
+            </ul>
+          </article>
+
+          <article class="news-col">
+            <div class="news-meta">
+              <span>INTERNSHIP · 2 MONTHS</span>
+              <span>HARDWARE &amp; IOT</span>
+            </div>
+            <h3>Rotors</h3>
+            <p class="news-role">Robotics Intern</p>
+            <ul class="news-list">
+              <li>Developed an IoT-based livestock monitoring collar to track body temperature, heart rate, and GPS location.</li>
+              <li>Integrated sensors with microcontrollers for real-time monitoring.</li>
+              <li>Built and tested a working prototype for large herd monitoring with the team.</li>
+            </ul>
+          </article>
+
+          <article class="news-col news-col-featured">
+            <div class="news-meta">
+              <span>COMPETITION</span>
+              <span>TEAM OF 4</span>
+            </div>
+            <h3>
+              Deep Data Science Hackathon 3.0 —
+              <span class="circled-word">
+                Winner
+                <svg class="doodle-circle" viewBox="0 0 130 56" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 31C8 14 42 5 76 7C112 9 125 22 121 35C116 49 77 52 44 49C16 46 5 35 16 20"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+            </h3>
+            <p class="news-role">Team Member · 1st Place</p>
+            <ul class="news-list">
+              <li>Participated in a collaborative data science hackathon with 3 teammates and emerged as the Winner.</li>
+            </ul>
+            <p class="marker-note">↳ Team of 4 · Shipped under deadline pressure</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPREAD 03: SELECTED EDITIONS (PROJECTS) -->
+    <section class="spread double-rule" id="editions">
+      <div class="container">
+        <div class="spread-header">
+          <div>
+            <span class="col-kicker">SECTION B · SELECTED EDITIONS</span>
+            <h2 class="spread-heading">Projects Built <em>End-to-End</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="desktop" role="tab" aria-selected="false">Desktop &amp; Web</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLM</button>
+            <button type="button" class="filter-btn" data-filter="devtools" role="tab" aria-selected="false">Dev Tools</button>
+          </div>
+        </div>
+
+        <!-- Flagship Full-Width Cut -->
+        <article class="flagship-cut project-card" data-category="desktop ai">
+          <div class="flagship-copy">
+            <div class="news-meta">
+              <span>EDITION NO. 01 · FLAGSHIP</span>
+              <span>OFFLINE-FIRST DESKTOP POS</span>
+            </div>
+            <h3>RetailForge — Smart Retail POS &amp; Business Management System</h3>
+            <p>
+              Offline-first desktop POS application built for Indian retail shops with billing,
+              inventory, customer loyalty, analytics, and AI-powered recommendations.
+            </p>
+            <div class="tag-strip">
+              <span>Tauri v2 (Rust)</span>
+              <span>React 19</span>
+              <span>TypeScript</span>
+              <span>SQLite</span>
+            </div>
+            <button type="button" class="inspect-link project-detail-btn" data-project="retailforge">
+              Open Spec Sheet →
+            </button>
+          </div>
+
+          <div class="flagship-halftone" aria-hidden="true">
+            <div class="halftone-bg"></div>
+            <div class="blueprint-box">
+              <span class="mono-micro">ARCHITECTURE // LOCAL-FIRST</span>
+              <div class="bp-line"><span>UI</span><strong>React 19 + TS</strong></div>
+              <div class="bp-line"><span>HOST</span><strong>Tauri v2 (Rust)</strong></div>
+              <div class="bp-line"><span>DB</span><strong>Embedded SQLite</strong></div>
+              <div class="bp-line"><span>INTEL</span><strong>AI Basket Recs</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3-Column Sub-Projects -->
+        <div class="news-columns-3 sub-projects">
+          <article class="news-col project-card" data-category="ai">
+            <div class="news-meta">
+              <span>EDITION NO. 02</span>
+              <span>AI WEB APP</span>
+            </div>
+            <h3>Secure LLM Platform</h3>
+            <p>
+              Developed a responsive web interface and integrated secure API communication for
+              interacting with Large Language Models.
+            </p>
+            <div class="tag-strip">
+              <span>React.js</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <button type="button" class="inspect-link project-detail-btn" data-project="secure-llm">
+              Open Spec Sheet →
+            </button>
+          </article>
+
+          <article class="news-col project-card" data-category="devtools">
+            <div class="news-meta">
+              <span>EDITION NO. 03</span>
+              <span class="wip-tag">WIP</span>
+            </div>
+            <h3>readme-honesty-check</h3>
+            <p>
+              Terminal-adjacent tool that simulates a first-time user following a README’s setup
+              steps and flags missing prerequisites, unstated assumptions, order problems, platform
+              gaps, and dead ends.
+            </p>
+            <div class="tag-strip">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <button type="button" class="inspect-link project-detail-btn" data-project="readme-check">
+              Open Spec Sheet →
+            </button>
+          </article>
+
+          <article class="news-col project-card" data-category="desktop">
+            <div class="news-meta">
+              <span>EDITION NO. 04</span>
+              <span>SYSTEM DESIGN</span>
+            </div>
+            <h3>Food Waste Redistribution System</h3>
+            <p>
+              Developed a platform connecting food donors with distribution centers; contributed to
+              frontend development and system design.
+            </p>
+            <div class="tag-strip">
+              <span>Frontend</span>
+              <span>System Design</span>
+            </div>
+            <button type="button" class="inspect-link project-detail-btn" data-project="food-waste">
+              Open Spec Sheet →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAR-OUT INTERACTIVE ZINE LAB -->
+    <section class="spread tearout-section" id="lab">
+      <div class="container">
+        <div class="tearout-box">
+          <div class="tearout-top">
+            <div>
+              <span class="col-kicker">✂ TEAR-OUT INTERACTIVE LAB · CLIENT-SIDE SIMULATORS</span>
+              <h2 class="tearout-title">Try the Concepts Live</h2>
+            </div>
+            <div class="lab-tabs" role="tablist" aria-label="Interactive Lab Demos">
+              <button type="button" class="lab-tab active" data-demo="readme" role="tab" aria-selected="true">
+                readme-honesty-check
+              </button>
+              <button type="button" class="lab-tab" data-demo="pos" role="tab" aria-selected="false">
+                RetailForge POS
+              </button>
+              <button type="button" class="lab-tab" data-demo="iot" role="tab" aria-selected="false">
+                Rotors IoT Collar
+              </button>
+            </div>
+          </div>
+
+          <!-- Demo A: readme-honesty-check -->
+          <div class="lab-panel active" id="demo-readme" role="tabpanel">
+            <div class="lab-split">
+              <div>
+                <div class="lab-bar">
+                  <span>PASTE OR EDIT SETUP STEPS</span>
+                  <div class="preset-btns">
+                    <button type="button" class="zine-mini" id="readme-preset-bad">Flawed README</button>
+                    <button type="button" class="zine-mini" id="readme-preset-good">Clean README</button>
+                  </div>
+                </div>
+                <label for="readme-input" class="sr-only">README Setup Steps</label>
+                <textarea id="readme-input" class="zine-textarea" rows="6">## Quickstart
+1. Run `npm run dev`
+2. Copy `.env` and add your API key
+3. Run `pip install -r requirements.txt`
+4. Open `http://localhost:3000`</textarea>
+                <button type="button" class="zine-action-btn" id="run-readme-check">
+                  Run Honesty Audit →
+                </button>
+              </div>
+
+              <div class="lab-output">
+                <div class="lab-bar">
+                  <span>FIRST-TIME USER SIMULATION</span>
+                  <strong id="readme-score">4 issues flagged</strong>
+                </div>
+                <ul class="findings-list" id="readme-findings"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Demo B: RetailForge POS -->
+          <div class="lab-panel" id="demo-pos" role="tabpanel" hidden>
+            <div class="lab-split">
+              <div>
+                <div class="lab-bar">
+                  <span>TAP ITEMS TO RING UP BILL</span>
+                  <span>SQLITE LOCAL MODE</span>
+                </div>
+                <div class="pos-grid">
+                  <button type="button" class="pos-item" data-name="Basmati Rice 5kg" data-price="480">
+                    <span>Basmati Rice 5kg</span><small>₹480 +</small>
+                  </button>
+                  <button type="button" class="pos-item" data-name="Cold Pressed Oil 1L" data-price="265">
+                    <span>Cold Pressed Oil 1L</span><small>₹265 +</small>
+                  </button>
+                  <button type="button" class="pos-item" data-name="Masala Tea Pack" data-price="145">
+                    <span>Masala Tea Pack</span><small>₹145 +</small>
+                  </button>
+                  <button type="button" class="pos-item" data-name="Whole Wheat Atta 10kg" data-price="420">
+                    <span>Whole Wheat Atta 10kg</span><small>₹420 +</small>
+                  </button>
+                </div>
+              </div>
+
+              <div class="lab-output">
+                <div class="lab-bar">
+                  <span>OFFLINE RECEIPT SLIP</span>
+                  <button type="button" class="zine-mini" id="pos-clear">Clear Slip</button>
+                </div>
+                <ul class="pos-lines" id="pos-lines"></ul>
+                <div class="pos-reco" id="pos-reco">AI Reco: Tap an item to preview basket pairing.</div>
+                <div class="pos-total">
+                  <span>TOTAL</span>
+                  <strong id="pos-total">₹0</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Demo C: Rotors IoT Collar -->
+          <div class="lab-panel" id="demo-iot" role="tabpanel" hidden>
+            <div class="lab-split">
+              <div class="iot-readout">
+                <div class="iot-box">
+                  <span>BODY TEMP</span>
+                  <strong id="iot-temp">38.6 °C</strong>
+                </div>
+                <div class="iot-box">
+                  <span>HEART RATE</span>
+                  <strong id="iot-bpm">64 BPM</strong>
+                </div>
+                <div class="iot-box iot-full">
+                  <span>GPS COORDINATES</span>
+                  <strong id="iot-gps">28.2481° N, 77.0672° E</strong>
+                </div>
+                <button type="button" class="zine-action-btn" id="iot-pulse-btn">
+                  Sample Next Collar Packet →
+                </button>
+              </div>
+
+              <div class="lab-output">
+                <div class="lab-bar">
+                  <span>MICROCONTROLLER PULSE STREAM</span>
+                  <span>PROTOTYPE</span>
+                </div>
+                <div class="halftone-wave">
+                  <svg viewBox="0 0 360 80" preserveAspectRatio="none" aria-hidden="true">
+                    <path
+                      d="M0,40 L52,40 L68,40 L76,18 L84,62 L92,10 L100,52 L108,40 L174,40 L190,40 L198,20 L206,60 L214,12 L222,50 L230,40 L360,40"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.5"
+                    />
+                  </svg>
+                </div>
+                <p class="iot-caption">
+                  Simulated telemetry modeled after the livestock monitoring collar built during the Rotors Robotics Internship.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPREAD 04: SKILLS, EDUCATION & CERTIFICATIONS -->
+    <section class="spread double-rule" id="index">
+      <div class="container">
+        <div class="spread-header">
+          <div>
+            <span class="col-kicker">SECTION C · CLASSIFIEDS &amp; CREDENTIALS</span>
+            <h2 class="spread-heading">Technical <em>Index</em></h2>
+          </div>
+        </div>
+
+        <div class="directory-grid">
+          <div class="dir-block">
+            <h3 class="dir-heading">Skills Summary</h3>
+            <dl class="dir-dl">
+              <div>
+                <dt>Languages</dt>
+                <dd>Python, C++, Java, JavaScript, TypeScript, SQL, R</dd>
+              </div>
+              <div>
+                <dt>Web Development</dt>
+                <dd>HTML5, CSS3, React.js, React 19, Tailwind CSS</dd>
+              </div>
+              <div>
+                <dt>Backend &amp; Desktop</dt>
+                <dd>FastAPI, REST API Development, Tauri v2 (Rust)</dd>
+              </div>
+              <div>
+                <dt>Databases</dt>
+                <dd>PostgreSQL, MongoDB, SQLite</dd>
+              </div>
+              <div>
+                <dt>Tools &amp; Platforms</dt>
+                <dd>Git, GitHub, Vercel, Power BI, Jupyter Notebook, VS Code, MS Word, MS Excel</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="dir-block">
+            <h3 class="dir-heading">Education</h3>
+            <ul class="dir-list">
+              <li>
+                <div class="dir-top">
+                  <strong>K.R. Mangalam University</strong>
+                  <span>2024 – Present</span>
+                </div>
+                <p>Bachelor of Computer Applications (AI &amp; Data Science) · Sohna, Haryana</p>
+              </li>
+              <li>
+                <div class="dir-top">
+                  <strong>Kendriya Vidyalaya, Dwarka Sector-8</strong>
+                  <span>2017 – 2024</span>
+                </div>
+                <p>Higher Secondary Education · New Delhi</p>
+              </li>
+              <li>
+                <div class="dir-top">
+                  <strong>Shanti Gyan Niketan</strong>
+                  <span>Nursery – Class 6</span>
+                </div>
+                <p>Schooling · Dwarka, New Delhi</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="dir-block">
+            <h3 class="dir-heading">Certifications</h3>
+            <ul class="dir-list">
+              <li>
+                <div class="dir-top">
+                  <strong>Google AI Professional Certificate</strong>
+                  <span>Jun 2026</span>
+                </div>
+                <p>
+                  AI Fundamentals, AI for Brainstorming &amp; Planning, Research &amp; Insights, Writing &amp;
+                  Communication, Content Creation, Data Analysis, and App Building. Official Google Certificate &amp; Digital Badge.
+                </p>
+              </li>
+              <li>
+                <div class="dir-top">
+                  <strong>Big Data Technologies – Spark</strong>
+                  <span>Jun 2026</span>
+                </div>
+                <p>Issued by IBM Career Education Program.</p>
+              </li>
+              <li>
+                <div class="dir-top">
+                  <strong>Full Stack Developer Certification</strong>
+                  <span>Great Learning</span>
+                </div>
+                <p>Hands-on frontend and backend development with HTML, CSS, JavaScript, React, and APIs.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLOPHON / CONTACT -->
+    <section class="spread double-rule colophon-section" id="colophon">
+      <div class="container colophon-grid">
+        <div>
+          <span class="col-kicker">SECTION D · COLOPHON &amp; CONTACT</span>
+          <h2 class="colophon-title">
+            Let’s work on something
+            <span class="marker-highlight">worth printing.</span>
+          </h2>
+
+          <div class="contact-ledger">
+            <div class="contact-row">
+              <span>EMAIL</span>
+              <a href="mailto:lakshya260107@gmail.com">lakshya260107@gmail.com</a>
+              <button type="button" class="zine-mini copy-btn" data-copy="lakshya260107@gmail.com">Copy</button>
+            </div>
+            <div class="contact-row">
+              <span>MOBILE</span>
+              <a href="tel:+917011185615">+91-7011185615</a>
+              <button type="button" class="zine-mini copy-btn" data-copy="+91-7011185615">Copy</button>
+            </div>
+            <div class="contact-row">
+              <span>GITHUB</span>
+              <a href="https://github.com/lakshyadangwal" target="_blank" rel="noopener noreferrer">github.com/lakshyadangwal ↗</a>
+              <span></span>
+            </div>
+            <div class="contact-row">
+              <span>LINKEDIN</span>
+              <a href="https://www.linkedin.com/in/lakshya-dangwal-42117a30b" target="_blank" rel="noopener noreferrer">lakshya-dangwal-42117a30b ↗</a>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="zine-form" id="contact-form" novalidate>
+          <h3>Send a Note</h3>
+          <p>Opens a ready-to-send draft in your email client.</p>
+
+          <label for="sender-name">Name</label>
+          <input id="sender-name" type="text" placeholder="Your name" required />
+
+          <label for="sender-subject">Subject</label>
+          <input id="sender-subject" type="text" placeholder="Internship / Collaboration" required />
+
+          <label for="sender-message">Message</label>
+          <textarea id="sender-message" rows="3" placeholder="Hi Lakshya, ..." required></textarea>
+
+          <button type="submit" class="zine-action-btn btn-full">Draft Email ↗</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="zine-footer">
+    <div class="container footer-inner">
+      <span>© <span id="current-year">2026</span> LAKSHYA DANGWAL · ZINE EDITION</span>
+      <a href="#top">BACK TO MASTHEAD ↑</a>
+    </div>
+  </footer>
+
+  <!-- Spec Sheet Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <span class="col-kicker" id="modal-type"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="zine-mini" id="modal-close" aria-label="Close modal">Close ✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary" class="modal-summary"></p>
+        <h4>Implementation Notes</h4>
+        <ul id="modal-highlights" class="news-list"></ul>
+        <h4>Stack</h4>
+        <div id="modal-tags" class="tag-strip"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>
